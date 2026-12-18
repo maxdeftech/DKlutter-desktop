@@ -1,19 +1,19 @@
 {
-  "version": "1.2.2",
-  "date": "November 20, 2026",
+  "version": "1.2.4",
+  "date": "December 18, 2026",
   "platform": "macOS",
   "architecture": "Apple Silicon",
   "minimumMacOS": "13.0",
   "downloads": [
     {
       "name": "DKlutter-macOS-Apple-Silicon.dmg",
-      "sha256": "9a79262a68677a2d8e846de1540b1db89e20a78419d9adb5623b738ec7b42fcf",
-      "url": "https://github.com/maxdeftech/DKlutter-desktop/releases/download/v1.2.2/DKlutter-macOS-Apple-Silicon.dmg"
+      "sha256": "9397d0a1b895886bf6ab4c00c5fafbf08dc439bc39734ba004e10a79f0462be3",
+      "url": "https://github.com/maxdeftech/DKlutter-desktop/releases/download/v1.2.4/DKlutter-macOS-Apple-Silicon.dmg"
     },
     {
       "name": "DKlutter-macOS-Apple-Silicon.zip",
-      "sha256": "f8251aafae9232c5c5d71566daafe1ecbf116fe2580f8bcdfe59d5273cf91fff",
-      "url": "https://github.com/maxdeftech/DKlutter-desktop/releases/download/v1.2.2/DKlutter-macOS-Apple-Silicon.zip"
+      "sha256": "9ca4be055389bf27d1f66ad94eca32a708d3108565768f1959012f3037edac68",
+      "url": "https://github.com/maxdeftech/DKlutter-desktop/releases/download/v1.2.4/DKlutter-macOS-Apple-Silicon.zip"
     }
   ]
 }

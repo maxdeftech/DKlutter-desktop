@@ -2,6 +2,18 @@
 
 A plain-language history of workspace features and Mac app improvements. Only the current installer is available here.
 
+## 1.2.4 · December 18, 2026
+
+### Features
+
+- DKlutter is free for everyone. All accounts have full feature access.
+- Removed checkout, billing settings and trial countdowns.
+
+### Mac app & installer
+
+- Updated the Apple Silicon installer to include the free workspace.
+- Fixed notification setup so the Mac app uses native macOS alerts.
+
 ## 1.2.2 · November 20, 2026
 
 ### Features
