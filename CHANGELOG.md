@@ -2,6 +2,19 @@
 
 A plain-language history of workspace features and Mac app improvements. Only the current installer is available here.
 
+## 1.2.6 · December 18, 2026
+
+### Mac app & installer
+
+- DKlutter checks for updates at launch. An in-app banner shows when an update is downloading and lets you restart to install it.
+
+## 1.2.5 · December 18, 2026
+
+### Mac app & installer
+
+- The Apple Silicon download is signed and notarized for installation on macOS.
+- Choose Check for Updates from the DKlutter menu to download and install future releases in the app.
+
 ## 1.2.4 · December 18, 2026
 
 ### Features
